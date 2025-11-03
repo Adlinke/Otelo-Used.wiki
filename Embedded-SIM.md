@@ -1,0 +1,5 @@
+AT+CPIN?
+AT+COPS?
+AT+CSQ
+AT+CMGF=1
+AT+CMGS="Nummer"
